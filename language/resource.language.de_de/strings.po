@@ -751,7 +751,7 @@ msgstr "Verschiedene Optionen"
 #: /1080i/Includes_Search.xml
 msgctxt "#31155"
 msgid "Decades"
-msgstr "Dekaden"
+msgstr "Jahrzehnte"
 
 #: /1080i/Includes_Views_Row.xml
 msgctxt "#31156"
@@ -3006,7 +3006,7 @@ msgstr "Zeigt die Entdecken-Listen im Such-Hub an."
 #: /1080i/Dialog_DialogShortcuts.xml
 msgctxt "#31725"
 msgid "Include the movie decades list in discover."
-msgstr "Nimmt die Liste der Film-Dekaden in „Entdecken“ auf."
+msgstr "Nimmt die Liste der Film-Jahrzehnte in „Entdecken“ auf."
 
 #: /1080i/Dialog_DialogShortcuts.xml
 msgctxt "#31726"
@@ -3546,7 +3546,7 @@ msgstr "Quellen"
 #: /1080i/Includes_Search.xml
 msgctxt "#31852"
 msgid "Decade"
-msgstr "Dekade"
+msgstr "Jahrzehnt"
 
 #: /1080i/Dialog_DialogSelect.xml
 msgctxt "#31853"
